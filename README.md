@@ -117,13 +117,23 @@
 </details>
 
 <details>
-<summary><strong>Gabarit</strong> · 1 model</summary>
+<summary><strong>Gabarit</strong> · 3 models</summary>
 
 <table>
 <tr>
 <td width="50%" align="center">
+  <a href="src/gabarit/percage-poutre.scad"><img src="docs/previews/gabarit/percage-poutre.png" alt="Preview of Percage Poutre" width="280"></a><br>
+  <a href="src/gabarit/percage-poutre.scad"><strong>Percage Poutre</strong></a>
+</td>
+<td width="50%" align="center">
   <a href="src/gabarit/poignee-ikea.scad"><img src="docs/previews/gabarit/poignee-ikea.png" alt="Preview of Poignee IKEA" width="280"></a><br>
   <a href="src/gabarit/poignee-ikea.scad"><strong>Poignee IKEA</strong></a>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center">
+  <a href="src/gabarit/pose-profile.scad"><img src="docs/previews/gabarit/pose-profile.png" alt="Preview of Pose Profile" width="280"></a><br>
+  <a href="src/gabarit/pose-profile.scad"><strong>Pose Profile</strong></a>
 </td>
 <td width="50%"></td>
 </tr>
@@ -316,7 +326,7 @@
 </details>
 
 <details>
-<summary><strong>Supports</strong> · 2 models</summary>
+<summary><strong>Supports</strong> · 3 models</summary>
 
 <table>
 <tr>
@@ -325,9 +335,16 @@
   <a href="src/supports/aqara-hub-m2.scad"><strong>Aqara Hub M2</strong></a>
 </td>
 <td width="50%" align="center">
+  <a href="src/supports/crochet-rail-tableau.scad"><img src="docs/previews/supports/crochet-rail-tableau.png" alt="Preview of Crochet Rail Tableau" width="280"></a><br>
+  <a href="src/supports/crochet-rail-tableau.scad"><strong>Crochet Rail Tableau</strong></a>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center">
   <a href="src/supports/netatmo-relay-wall-mount.scad"><img src="docs/previews/supports/netatmo-relay-wall-mount.png" alt="Preview of Netatmo Relay Wall Mount" width="280"></a><br>
   <a href="src/supports/netatmo-relay-wall-mount.scad"><strong>Netatmo Relay Wall Mount</strong></a>
 </td>
+<td width="50%"></td>
 </tr>
 </table>
 
